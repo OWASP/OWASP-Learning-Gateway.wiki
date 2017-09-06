@@ -3,7 +3,7 @@ Welcome to the OLP wiki!
 OLP Assets
 
 {| class="wikitable"
-|- OWASP Brooklyn Website | https://owaspbrooklyn.github.io/OWASP-Brooklyn-website/
+|- | OWASP Brooklyn Website,  https://owaspbrooklyn.github.io/OWASP-Brooklyn-website/
 |- OWASP Learning Gateway Project | https://www.owasp.org/index.php/OWASP_Learning_Gateway_Project
 |- OLG Github | https://github.com/OWASP/OWASP-Learning-Gateway
 |- OLG Platform | http://learning-gateway.herokuapp.com/
